@@ -1,0 +1,69 @@
+﻿.ac_results {
+	padding: 0px;
+	width: 770px !important;
+	border: 1px solid black;
+	background-color: white;
+	overflow: hidden;
+	z-index: 99999;
+	width: 217px;
+}
+
+.ac_results ul {
+	width: 100%;
+	list-style-position: outside;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.ac_results li {
+	margin: 0px;
+	padding: 8px 5px;
+	cursor: default;
+	display: block;
+	/* 
+	if width will be 100% horizontal scrollbar will apear 
+	when scroll mode will be used
+	*/
+	width: 100%;	font: menu;
+	font-size: 16px;
+	/* 
+	it is very important, if line-height not setted or setted 
+	in relative units scroll will be broken in firefox
+	*/
+	line-height: 16px;
+	overflow: hidden;
+}
+
+.ac_loading {
+	background: white url('indicator.gif') right center no-repeat;
+}
+
+.ac_odd {
+	background-color: #eee;
+	color:#000!important;
+}
+
+.ac_over {
+	color:#F00 !important;
+}
+@media screen and (width:320px){
+	.ac_results{
+		width: 250px !important;
+	}
+}
+@media screen and (width:360px){
+	.ac_results{
+		width: 257px !important;
+	}
+}
+@media screen and (width:411px){
+	.ac_results{
+		width: 293px !important;
+	}
+}
+@media (max-width: 850px){
+	.ac_results{
+		width: 260px !important;
+	}
+}

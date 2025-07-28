@@ -1,0 +1,24 @@
+<div class="events-container">
+  <header class="events-header">
+    <h1>Our Events</h1>
+  </header>
+
+  <section class="events-section">
+    <h2>Our Upcoming Events</h2>
+    <div class="events" *ngFor="let events of events">
+      <img src="/assets/events/1.jpeg" alt="Event Image">
+      <div class="events-details">
+        <h3>{{ events.title }}</h3>
+        <p class="events-date">{{ events.date | date: 'd MMMM, yyyy' }}</p>
+        <p class="events-description">{{ events.description }}</p>
+        <button class="register-btn">Read More...</button> 
+      </div>
+    </div>
+  </section>
+
+  <!-- <section class="apply-section">
+    <h2>Apply For Admission</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec odio. Quisque volutpat mattis eros.</p>
+    <button class="apply-btn">Apply For Admission</button>
+  </section> -->
+</div>

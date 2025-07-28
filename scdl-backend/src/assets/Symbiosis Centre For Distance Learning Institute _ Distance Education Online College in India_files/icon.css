@@ -1,0 +1,163 @@
+
+.me {
+  width: 400px;
+  margin: 90px auto;
+}
+.me p,
+.me h1 {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-align: center;
+}
+.me p {
+  font-weight: 200;
+}
+.me span {
+  font-weight: bold;
+}
+.social-div {
+ position: fixed;
+top: 50%;
+right: 0;
+left: 97.3%;}
+
+
+.social-div ul {
+  padding: 0px;
+}
+.social-div ul li {
+    display: block;
+   /* margin: 5px;*/
+	margin: 0px 0px 0px -7px;
+    background:red;
+    width:215px;
+    text-align:left;
+    padding: 7px;
+    -webkit-border-radius:  33px 0px 0px 33px ;
+    -moz-border-radius:33px 0px 0px 33px ;
+    border-radius:33px 0px 0px 33px ;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+    transition: all 1s;
+}
+.social-div ul li:hover {
+  -webkit-transform: translate(-100px, 0);
+  -moz-transform: translate(-100px, 0);
+  -ms-transform: translate(-100px, 0);
+  -o-transform: translate(-100px, 0);
+  transform: translate(-100px, 0);
+  background: red;
+}
+.social-div ul li:hover a {
+  color: white;
+
+}
+
+
+
+
+
+.social-div ul li i {
+    margin-left: 1px;
+    color: white;
+    font-size: 1.4rem;
+}
+
+
+@media screen and (width:1024px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 120% !important;
+}
+}
+
+
+
+
+@media screen and (width:812px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 129% !important;
+}
+}
+
+
+@media screen and (width:800px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 129% !important;
+}
+}
+
+
+@media screen and (width:768px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 130% !important;
+}
+}
+
+
+@media screen and (width:736px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 131% !important;
+}
+}
+
+@media screen and (width:667px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 135% !important;
+}
+}
+
+@media screen and (width:600px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 139% !important;
+}
+}
+
+@media screen and (width:568px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 141% !important;
+}
+}
+
+@media screen and (width:414px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 157% !important;
+}
+}
+
+@media screen and (width:375px){
+  .social-div {
+    position: fixed;
+    top: 34%;
+    left: 163% !important;
+}
+}
+
+
+@media screen and (width:320px){
+.social-div {
+    position: fixed;
+    top: 50%;
+    left: 175% !important;
+}
+
+}
